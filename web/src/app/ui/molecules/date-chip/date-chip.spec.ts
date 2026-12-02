@@ -18,4 +18,20 @@ describe('NbDateChip (R-02.6)', () => {
     expect(r.instancia.data()).toBe('2026-11-05');
     expect(r.texto()).toContain('5 de nov.');
   });
+
+  it('abre o seletor de data ao clicar em qualquer ponto do chip', async () => {
+    const r = await renderizar(NbDateChip, { data: hojeISO() });
+    const input = r.q<HTMLInputElement>('input');
+    const showPicker = vi.fn();
+    Object.defineProperty(input, 'showPicker', { value: showPicker });
+    input.click();
+    expect(showPicker).toHaveBeenCalledOnce();
+  });
+
+  it('não quebra se o navegador não tiver showPicker ou recusar abrir', async () => {
+    const r = await renderizar(NbDateChip, { data: hojeISO() });
+    const input = r.q<HTMLInputElement>('input');
+    Object.defineProperty(input, 'showPicker', { value: () => { throw new DOMException('não permitido', 'NotAllowedError'); } });
+    expect(() => input.click()).not.toThrow();
+  });
 });

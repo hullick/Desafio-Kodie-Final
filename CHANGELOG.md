@@ -14,6 +14,16 @@ ganha a tag `vX.Y.Z` no `master`. Como lançar uma versão: `DESENVOLVIMENTO.md`
 
 ## [Não lançado]
 
+## [1.0.6] - 2026-12-02
+
+### Corrigido
+- O chip de data ("Hoje") abre o calendário ao clicar em qualquer ponto. No computador, o Chrome só
+  abria pelo ícone na ponta direita do campo.
+
+### Alterado
+- Datas que não são hoje nem ontem mostram o ano ("5 de nov. de 2026") no chip de data, na lista de
+  lançamentos e no histórico da caixinha.
+
 ## [1.0.5] - 2026-12-02
 
 ### Alterado
