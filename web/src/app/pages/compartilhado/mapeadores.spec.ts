@@ -14,7 +14,7 @@ describe('mapeadores', () => {
 
   it('agrupa por dia na ordem recebida', () => {
     const g = agruparPorDia([l('a', hoje), l('b', '2026-11-24'), l('c', '2026-11-24'), l('d', '2026-11-15')], hoje);
-    expect(g.map((x) => [x.rotulo, x.itens.length])).toEqual([['Hoje', 1], ['Ontem', 2], ['15 de nov.', 1]]);
+    expect(g.map((x) => [x.rotulo, x.itens.length])).toEqual([['Hoje', 1], ['Ontem', 2], ['15 de nov. de 2026', 1]]);
     expect(g[1].itens[0].subtitulo).toBe('Alimentação');
   });
 

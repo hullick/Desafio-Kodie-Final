@@ -75,14 +75,14 @@ export function ultimoDiaISO(m: Mes): string {
   return `${m.ano}-${String(m.mes).padStart(2, '0')}-${String(dia).padStart(2, '0')}`;
 }
 
-/** "Hoje", "Ontem" ou "25 de nov." relativo a `hoje` (ISO). */
+/** "Hoje", "Ontem" ou "25 de nov. de 2026" relativo a `hoje` (ISO). */
 export function rotuloDia(dataISO: string, hoje: string): string {
   if (dataISO === hoje) return 'Hoje';
   const ontem = new Date(`${hoje}T12:00:00Z`);
   ontem.setUTCDate(ontem.getUTCDate() - 1);
   if (dataISO === ontem.toISOString().slice(0, 10)) return 'Ontem';
-  const [, m, d] = dataISO.split('-').map(Number);
-  return `${d} de ${CURTOS[m - 1]}.`;
+  const [a, m, d] = dataISO.split('-').map(Number);
+  return `${d} de ${CURTOS[m - 1]}. de ${a}`;
 }
 
 /** "05/03/2027" (prazo da caixinha). */

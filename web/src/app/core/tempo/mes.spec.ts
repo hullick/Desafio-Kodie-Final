@@ -42,7 +42,8 @@ describe('mes', () => {
     expect(rotuloDia('2026-11-25', '2026-11-25')).toBe('Hoje');
     expect(rotuloDia('2026-11-24', '2026-11-25')).toBe('Ontem');
     expect(rotuloDia('2026-12-31', '2027-01-01')).toBe('Ontem');
-    expect(rotuloDia('2026-11-05', '2026-11-25')).toBe('5 de nov.');
+    expect(rotuloDia('2026-11-05', '2026-11-25')).toBe('5 de nov. de 2026');
+    expect(rotuloDia('2025-12-30', '2026-01-02')).toBe('30 de dez. de 2025');
   });
 
   it('formata data como dd/mm/aaaa', () => {
