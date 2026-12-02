@@ -14,6 +14,14 @@ ganha a tag `vX.Y.Z` no `master`. Como lançar uma versão: `DESENVOLVIMENTO.md`
 
 ## [Não lançado]
 
+## [1.0.7] - 2026-12-02
+
+### Alterado
+- Página de Privacidade informa o cookie de sessão (único, necessário para manter a pessoa conectada,
+  7 dias renovados com o uso), o IP e o navegador guardados em cada sessão e a preferência de ocultar
+  valores salva no aparelho, como pede o guia de cookies da ANPD. A política vai para a versão
+  `2026-12`, aceita nos novos cadastros; quem já tem conta continua com a versão que aceitou.
+
 ## [1.0.6] - 2026-12-02
 
 ### Corrigido

@@ -11,7 +11,7 @@ describe('/api/perfil', () => {
   it('GET devolve nome, e-mail, cadastro e aceite de quem está logado', async () => {
     const r = await chamar(perfil, 'GET', '/api/perfil', { conta: a });
     const p = (await r.json()) as Record<string, string>;
-    expect(p).toMatchObject({ nome: 'Larissa', email: a.email, versaoPolitica: '2026-11' });
+    expect(p).toMatchObject({ nome: 'Larissa', email: a.email, versaoPolitica: '2026-12' });
     expect(new Date(p['criadoEm']).getTime()).toBeGreaterThan(Date.now() - 60_000);
     expect(new Date(p['aceitePoliticaEm']).getTime()).toBeGreaterThan(Date.now() - 60_000);
   });
