@@ -14,6 +14,16 @@ ganha a tag `vX.Y.Z` no `master`. Como lançar uma versão: `DESENVOLVIMENTO.md`
 
 ## [Não lançado]
 
+## [1.0.5] - 2026-12-02
+
+### Alterado
+- Logo do NuBanko ("N.") no ícone do PWA, no favicon (ICO e SVG) e no ícone da tela de início do
+  iPhone (`apple-touch-icon`). O Android recorta os ícones `maskable` próprios, com margem de
+  segurança, e os ícones `any` ficam com os cantos arredondados.
+
+### Documentação
+- Vídeo do pitch (`NuBanko_Pitch_60s.mp4`) e o link para ele no README e em `docs/video.md`.
+
 ## [1.0.4] - 2026-11-27
 
 ### Documentação
