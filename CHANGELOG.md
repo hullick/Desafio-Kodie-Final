@@ -14,6 +14,8 @@ ganha a tag `vX.Y.Z` no `master`. Como lançar uma versão: `DESENVOLVIMENTO.md`
 
 ## [Não lançado]
 
+## [1.0.7] - 2026-12-02
+
 ### Alterado
 - Página de Privacidade informa o cookie de sessão (único, necessário para manter a pessoa conectada,
   7 dias renovados com o uso), o IP e o navegador guardados em cada sessão e a preferência de ocultar
