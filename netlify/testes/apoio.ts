@@ -40,7 +40,7 @@ export function emailNovo(): string {
 
 export async function cadastrar(nome = 'Lari Teste'): Promise<Conta> {
   const email = emailNovo();
-  const res = await chamarAuth('/sign-up/email', { name: nome, email, password: SENHA, aceiteVersao: '2026-11' });
+  const res = await chamarAuth('/sign-up/email', { name: nome, email, password: SENHA, aceiteVersao: '2026-12' });
   if (res.status !== 200) throw new Error(`cadastro falhou: ${res.status} ${await res.text()}`);
   const corpo = (await res.json()) as { user: { id: string } };
   return { id: corpo.user.id, email, nome, cookie: cookieDe(res) };

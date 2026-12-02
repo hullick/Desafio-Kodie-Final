@@ -18,7 +18,7 @@ import { urlDoSite } from './site.ts';
  *   desse id e a trigger criar_perfil o move para perfis.nome_cifrado.
  */
 
-export const POLITICA_VERSAO = '2026-11';
+export const POLITICA_VERSAO = '2026-12';
 
 /** "Esqueci a senha" só funciona com SMTP. Sem SMTP_HOST (produção hoje), as rotas respondem 404. */
 export const RECUPERACAO_SENHA = Boolean(process.env['SMTP_HOST']);

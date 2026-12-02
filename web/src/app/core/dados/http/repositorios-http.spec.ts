@@ -177,7 +177,7 @@ describe('SessaoHttp', () => {
   it('cadastrar manda nome, e-mail, senha e a versão da política, e já entra', async () => {
     const p = s.cadastrar({ nome: ' Bia ', email: 'BIA@x.com', senha: 'Senha123!' });
     expect(responder('POST', '/api/auth/sign-up/email', { user: {} }).body)
-      .toEqual({ name: 'Bia', email: 'bia@x.com', password: 'Senha123!', aceiteVersao: '2026-11' });
+      .toEqual({ name: 'Bia', email: 'bia@x.com', password: 'Senha123!', aceiteVersao: '2026-12' });
     await p;
     expect(s.autenticado()).toBe(true);
   });
