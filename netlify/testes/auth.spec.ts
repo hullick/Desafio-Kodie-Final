@@ -7,7 +7,7 @@ import perfil from '../functions/perfil.mts';
 afterAll(limparContas);
 
 const novaConta = (extra: Record<string, unknown> = {}) =>
-  ({ name: 'Lari', email: emailNovo(), password: SENHA, aceiteVersao: '2026-11', ...extra });
+  ({ name: 'Lari', email: emailNovo(), password: SENHA, aceiteVersao: '2026-12', ...extra });
 
 describe('/api/auth: cadastro (spec 01, sem confirmação de e-mail)', () => {
   it('cadastra, já entra na conta e cria o perfil com o nome cifrado', async () => {
