@@ -71,7 +71,7 @@ O **NuBanko** resolve isso com três coisas, e só três:
 | Luís | Product Owner | Problema, persona e funcionalidades priorizadas: [Sobre](#-sobre) e [specs](docs/specs/README.md) |
 | Pedro Henrique Amaral | UX/UI Designer | Protótipo das telas, fluxo e identidade visual: [`design/`](design/) e [design system](design/nubanko_neo_fintech/DESIGN.md) |
 | Vinícius Noronha | AI Builder | Prompt mestre e [Prompt Log](#-prompt-log) |
-| Claudio | Tech Lead | Estrutura técnica e decisões: [guia de desenvolvimento](DESENVOLVIMENTO.md), [ADR do backend](docs/adr/0001-backend-netlify.md) e [API](docs/api/openapi.yaml) |
+| Claudio Gonçalves | Tech Lead | Estrutura técnica e decisões: [guia de desenvolvimento](DESENVOLVIMENTO.md), [ADR do backend](docs/adr/0001-backend-netlify.md) e [API](docs/api/openapi.yaml) |
 | Hullick Bartholo Gomes | QA e Privacidade | Plano de testes, registro de bugs e checklist de segurança e LGPD: [Qualidade, segurança e LGPD](#-qualidade-segurança-e-lgpd) |
 
 ## 🧭 Objetivos
@@ -165,7 +165,7 @@ Ferramentas de IA usadas: ferramenta de design para os mockups e o design system
 | 3 | Luís (PO) | *a incluir* | | | |
 | 4 | Pedro Henrique Amaral (UX/UI) | *a incluir* | | | |
 | 5 | Vinícius Noronha (AI Builder) | "Compare as regras do projeto (docs/specs/) com o projeto entregue e aponte só o que estiver faltando, quebrado ou fora do combinado, sem sugerir nem inventar coisa nova." | Revisão geral fiel ao plano do time, sem a IA fugir do escopo | A IA comparou specs e código, mas também sugeriu melhorias fora do briefing e apontou um erro de código que não existia | Descartamos as sugestões fora do escopo e conferimos o erro apontado contra as specs e o código antes de mudar qualquer coisa |
-| 6 | Claudio (Tech Lead) | *a incluir* | | | |
+| 6 | Claudio Gonçalves (Tech Lead) | *a incluir* | | | |
 
 ## 🛡️ Qualidade, segurança e LGPD
 
