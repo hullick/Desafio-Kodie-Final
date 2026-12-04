@@ -165,7 +165,7 @@ Ferramentas de IA usadas: ferramenta de design para os mockups e o design system
 | 3 | Luís (PO) | *a incluir* | | | |
 | 4 | Pedro Henrique Amaral (UX/UI) | *a incluir* | | | |
 | 5 | Vinícius Noronha (AI Builder) | "Compare as regras do projeto (docs/specs/) com o projeto entregue e aponte só o que estiver faltando, quebrado ou fora do combinado, sem sugerir nem inventar coisa nova." | Revisão geral fiel ao plano do time, sem a IA fugir do escopo | A IA comparou specs e código, mas também sugeriu melhorias fora do briefing e apontou um erro de código que não existia | Descartamos as sugestões fora do escopo e conferimos o erro apontado contra as specs e o código antes de mudar qualquer coisa |
-| 6 | Claudio (Tech Lead) | *a incluir* | | | |
+| 6 | Claudio Goncalves (Tech Lead) | Defina contexto do projeto, padrões de nomenclatura e formatação, regras de revisão focadas em erros e casos limite, e restrições de segurança/desempenho — tudo em tópicos curtos, priorizando o que é crítico para o Copilot ler dentro do limite de caracteres. | transformar as regras do projeto em contexto persistente que o Copilot lê automaticamente, garantindo eliminar repetição, uificar padrões e focar no crítico — IA prioriza tratamento de erros e casos limite na revisão. | | |
 
 ## 🛡️ Qualidade, segurança e LGPD
 
